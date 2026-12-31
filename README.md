@@ -7,22 +7,57 @@ Cripedit is a Linux-first offline video editor built with Python, CustomTkinter,
 - FFmpeg and FFprobe installed on the system
 - CustomTkinter and Pillow in the virtual environment
 
-## Quick start
+## O‘rnatish
 
-Windows:
+### Linux (Ubuntu/Debian)
+
+1. Kerakli dasturlarni o‘rnating:
+
+```bash
+sudo apt update
+sudo apt install git python3 python3-venv python3-tk ffmpeg
+```
+
+2. Loyihani yuklab oling:
+
+```bash
+git clone https://github.com/criper73733/cripedit-2.0.git
+cd cripedit-2.0
+```
+
+3. Virtual muhit yarating va kutubxonalarni o‘rnating:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+4. Dasturni ishga tushiring:
+
+```bash
+bash run.sh
+```
+
+Keyingi safar `cripedit-2.0` papkasida faqat `bash run.sh` yozish kifoya.
+
+### Windows
+
+1. [Git](https://git-scm.com/download/win), [Python 3.11+](https://www.python.org/downloads/) va [FFmpeg](https://ffmpeg.org/download.html) ni o‘rnating. FFmpeg’ning `bin` papkasini `PATH` ga qo‘shing.
+2. Terminalda quyidagilarni yozing:
 
 ```bat
+git clone https://github.com/criper73733/cripedit-2.0.git
+cd cripedit-2.0
+py -3 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
 run.bat
 ```
 
-Linux/macOS:
+### Yangilash
 
 ```bash
-chmod +x run.sh
-./run.sh
+git pull
 ```
-
-Both launch scripts use an existing `.venv`/`venv` when available and check Python, dependencies, FFmpeg, and FFprobe before starting. Install dependencies with `python -m pip install -r requirements.txt` (use `py -3` on Windows) if needed.
 
 ## First-phase features
 
